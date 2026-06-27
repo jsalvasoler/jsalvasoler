@@ -1,7 +1,7 @@
 ## Joan Salvà Soler
 
 
-I am an ML Software Engineer at H2O.ai based in Vienna.
+I am an ML Engineer at Canva based in Vienna.
 
 Check out my [website](https://jsalvasoler.github.io/), where I write more in detail about some of the projects here.
 
