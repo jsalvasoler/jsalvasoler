@@ -3,7 +3,7 @@
 
 I am an ML Engineer at Canva based in Vienna.
 
-Check out my [website](https://jsalvasoler.github.io/), where I write more in detail about some of the projects here.
+Check out my [website](https://jsalvasoler.pages.dev/), where I write more in detail about some of the projects here.
 
 In my repositories you can find:
    - A Visual Analogy Reasoning Model for the KiVA-ICCV challenge
@@ -15,7 +15,7 @@ In my repositories you can find:
 
 <center>
    
-[![Website Button](https://img.shields.io/badge/Website-https%3A%2F%2Fjsalvasoler.github.io-green)](https://jsalvasoler.github.io)
+[![Website Button](https://img.shields.io/badge/Website-https%3A%2F%2Fjsalvasoler.pages.dev-green)](https://jsalvasoler.pages.dev)
 [![Email Button](https://img.shields.io/badge/Email-jsalvasoler%40hotmail.com-D14836)](mailto:jsalvasoler@hotmail.com)
 [![LinkedIn Button](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/jsalvasoler)
  
